@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Prince India Cloth Hangers</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        /* Shared Styles */
+        :root { --primary: #2563EB; --secondary: #0F172A; --bg-light: #F8FAFC; --white: #fff; --gray-500: #64748B; --radius-lg: 20px; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; color: var(--secondary); background: var(--bg-light); line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        h1, h2 { font-family: 'Playfair Display', serif; font-weight: 700; }
+        a { text-decoration: none; color: inherit; }
+        
+        /* Header */
+        header { position: fixed; top: 0; width: 100%; z-index: 1000; background: rgba(255,255,255,0.95); padding: 20px 0; border-bottom: 1px solid #eee; }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 700; color: var(--primary); }
+        .nav-links { display: flex; gap: 30px; list-style: none; }
+        .nav-links a.active { color: var(--primary); border-bottom: 2px solid var(--primary); }
+        .mobile-menu-btn { display: none; font-size: 1.5rem; }
+
+        /* Form & Info */
+        .page-header { padding: 140px 0 60px; text-align: center; }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; margin-bottom: 80px; }
+        
+        .info-card { background: var(--primary); color: var(--white); padding: 40px; border-radius: var(--radius-lg); }
+        .info-item { display: flex; gap: 15px; margin-bottom: 30px; align-items: flex-start; }
+        .info-item i { font-size: 1.5rem; opacity: 0.8; }
+        
+        .contact-form { background: var(--white); padding: 40px; border-radius: var(--radius-lg); box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: 600; font-size: 0.9rem; }
+        .form-control { width: 100%; padding: 12px; border: 1px solid #e2e8f0; border-radius: 8px; font-family: inherit; }
+        .btn-submit { background: var(--secondary); color: var(--white); padding: 12px 30px; border-radius: 8px; border: none; cursor: pointer; font-weight: 600; width: 100%; }
+
+        @media (max-width: 768px) {
+            .contact-grid { grid-template-columns: 1fr; }
+            .nav-links { display: none; }
+            .mobile-menu-btn { display: block; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><i class="fa-solid fa-layer-group"></i> Prince India</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="product.html">Products</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Get In Touch</h1>
+            <p style="color: var(--gray-500);">Questions about models, installation or warranty? We're available across Bangalore.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="contact-grid">
+            <div class="info-card">
+                <h3 style="margin-bottom: 30px;">Contact Information</h3>
+                
+                <div class="info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <strong>Address:</strong>
+                        <p>Sobha Dream Acres, Opposite shop no 4, Rbw water plant, Panathur Main Road (560087), Bangalore, Karnataka</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <strong>Phone & WhatsApp:</strong>
+                        <p>+91 63632 16484</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <strong>Email:</strong>
+                        <p>princeindiaclothhangersales@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h3>Request a Free Site Visit</h3>
+                <form>
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" class="form-control" placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" class="form-control" placeholder="Enter valid phone number">
+                    </div>
+                    <div class="form-group">
+                        <label>Email (Optional)</label>
+                        <input type="email" class="form-control" placeholder="Enter email address">
+                    </div>
+                    <div class="form-group">
+                        <label>Message / Requirements</label>
+                        <textarea class="form-control" rows="4" placeholder="Describe your requirement"></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Request Call Back</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        document.querySelector('.mobile-menu-btn').addEventListener('click', () => {
+            const nav = document.querySelector('.nav-links');
+            nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+            nav.style.flexDirection = 'column';
+            nav.style.position = 'absolute';
+            nav.style.top = '80px';
+            nav.style.left = '0';
+            nav.style.width = '100%';
+            nav.style.background = 'white';
+            nav.style.padding = '20px';
+            nav.style.boxShadow = '0 10px 15px -3px rgba(0,0,0,0.1)';
+        });
+    </script>
+</body>
+</html>
